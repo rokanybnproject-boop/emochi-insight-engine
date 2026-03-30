@@ -1,0 +1,25 @@
+# Data files
+*.csv
+data/
+
+# Analysis output
+output/
+assets/tasks/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Temp
+.DS_Store
+*.log
+/tmp/
+
+# IDE
+.vscode/
+.idea/
+
+# Env
+.env
